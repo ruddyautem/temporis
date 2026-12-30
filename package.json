@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@elysia/eden": "2.0.0-rc.1",
-    "@tanstack/react-query": "5.108.9",
+    "@tanstack/react-query": "5.109.0",
     "@upstash/realtime": "1.2.3",
     "@upstash/redis": "1.41.1",
     "date-fns": "^4.4.0",
@@ -20,7 +20,7 @@
     "exact-mirror": "1.2.8",
     "nanoid": "^6.0.2",
     "next": "16.5.3",
-    "next-intl": "4.17.4",
+    "next-intl": "4.17.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-toastify": "11.2.0",
